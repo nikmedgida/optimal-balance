@@ -1,5 +1,3 @@
-<meta name="google-site-verification" content="Nyvq-9X4JasgATvZu61LVK1TbfUzUD0wNNDxJrcc4wI" />
-
 
 # **OPTIMAL BALANCE**
 
